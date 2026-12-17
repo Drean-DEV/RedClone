@@ -1,0 +1,11 @@
+{
+  "tasks": {
+    "dev": "deno run --allow-env --allow-net --watch app-run.js",
+    "start": "deno run --allow-env --allow-net app-run.js"
+  },
+  "imports": {
+    "@hono/hono": "jsr:@hono/hono@4.8.12",
+    "postgres": "npm:postgres@3.4.7",
+    "scrypt": "jsr:@denorg/scrypt@4.4.4"
+  }
+}
